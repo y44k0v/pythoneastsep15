@@ -27,8 +27,8 @@ Good luck!
 # DO NOT CHANGE the function signature (name and parameters).
 # --------------------------------------------------------------------------
 
-def calculate_bmi(weight_kg, height_m):
-    """
+
+"""
     Calculates the Body Mass Index (BMI).
 
     Args:
@@ -45,12 +45,17 @@ def calculate_bmi(weight_kg, height_m):
     #     return None # Or raise ValueError("Height cannot be zero or negative.")
     # bmi = weight_kg / (height_m ** 2)
     # return bmi
-    pass # Remove this line when you start implementing
+def calculate_bmi(weight_kg, height_m):
+        if(height_m <= 0):
+            return None
+        else :
+            bmi= weight_kg/height_m**2
+            return bmi
 
 # --------------------------------------------------------------------------
 # You can add example usage here to test your function manually (optional)
-# if __name__ == "__main__":
-#     print("BMI for 70kg, 1.75m:", calculate_bmi(70, 1.75))
-#     print("BMI for 0kg, 1.75m:", calculate_bmi(0, 1.75))
-#     print("BMI for 70kg, 0m:", calculate_bmi(70, 0))
+if __name__ == "__main__":
+     print("BMI for 70kg, 1.75m:", calculate_bmi(70, 1.75))
+     print("BMI for 0kg, 1.75m:", calculate_bmi(0, 1.75))
+     print("BMI for 70kg, 0m:", calculate_bmi(70, 0))
 # --------------------------------------------------------------------------
